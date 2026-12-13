@@ -1,2 +1,27 @@
-# tthol-client-releases
-TTHOL 新 client 測試版下載（只放發布檔，原始碼不在這裡）
+# TTHOL 新 client 測試版
+
+這裡只放測試版的下載檔，原始碼不在這裡。
+
+## 下載
+
+到 [最新版](https://github.com/hanshino/tthol-client-releases/releases/latest) 下載 `TtholClient-<版本>.zip`（約 92 MB）。
+
+## 安裝
+
+1. 先裝好官方《武林同萌傳 Online》。新 client 會用官方的圖檔和資料。
+2. 把 zip 解壓縮到官方遊戲的資料夾裡，也就是有 `tthola.dat` 的那個資料夾。
+   直接解在裡面，或用「解壓縮全部」預設建的新資料夾都可以。
+3. 開啟 `TtholClient.exe`。
+
+官方裝在 `C:\Program Files` 底下的話，Windows 不讓一般權限寫入，請改解到桌面等其他地方，第一次開啟時再選官方遊戲的資料夾。
+
+## 更新
+
+有新版本時，開遊戲會問要不要更新。按「更新」就會自動下載、換好、重新開啟。
+下載或換檔失敗時，會放回原本的版本並開啟它。
+
+## 回報問題
+
+在遊戲裡按 `Ctrl+Alt+R`，或在聊天輸入 `/回報`。
+桌面會多一個 `TTHOL回報-日期.zip`，裡面有版本、記錄檔和當時的畫面，不含帳號和密碼。
+把它傳給我們，並說說發生了什麼事、當時在做什麼。
